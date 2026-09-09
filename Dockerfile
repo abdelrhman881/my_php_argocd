@@ -6,4 +6,4 @@ RUN docker-php-ext-install mysqli
 
 WORKDIR /var/www/html/
 
-COPY php.index .
+COPY index.php .
