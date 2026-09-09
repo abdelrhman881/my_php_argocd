@@ -1,0 +1,11 @@
+services:
+
+  mysql_db:
+    image: mysql
+    environment:  
+      MYSQL_ROOT_PASSWORD: admin
+
+  php_app:
+    build: .
+    ports:
+      - "8080:80"
