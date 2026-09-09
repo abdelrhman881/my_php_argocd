@@ -3,7 +3,7 @@ error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
 $dbname = 'mysql';  // don't update this line 
-$dbuser = 'admin';
+$dbuser = 'abdo';
 $dbpass = 'admin';
 $dbhost = 'mysql_db';
  
