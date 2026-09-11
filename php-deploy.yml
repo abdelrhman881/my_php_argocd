@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: php-deploy
+  name: php-deploy
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: php-deploy
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: php-deploy
+    spec:
+      containers:
+      - image: abdelrhman11/php_app:02
+        name: php-app-5t9nb
+        resources: {}
+status: {}

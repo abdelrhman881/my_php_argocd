@@ -1,6 +1,6 @@
 services:
 
-  mysql_db:
+  mysql-db:
     image: mysql
     environment:  
       MYSQL_DATABASE: mysql
