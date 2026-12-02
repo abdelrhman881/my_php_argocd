@@ -18,5 +18,11 @@ spec:
       containers:
       - image: abdelrhman11/php_app:02
         name: php-app-5t9nb
+        env:
+        - name: DB_PASS
+          valueFrom:
+            secretKeyRef:
+              name: app-conf
+              key: DB_PASS
         resources: {}
 status: {}

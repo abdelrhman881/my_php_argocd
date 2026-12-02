@@ -19,12 +19,21 @@ spec:
       - image: mysql
         name: mysql
         env:
-        - name: MYSQL_DATABASE
-          value: mysql
-        - name: MYSQL_USER
-          value: abdo
-        - name: MYSQL_PASSWORD
-          value: admin
+        - name: DB_USER
+          valueFrom:
+            secretKeyRef:
+              name: app-conf
+              key: root
+        - name: DB_PASS
+          valueFrom:
+            secretKeyRef:
+              name: app-conf
+              key: DB_PASS
+        - name: DB_HOST
+          valueFrom:
+            secretKeyRef:
+              name: app-conf
+              key: DB_HOST
         - name: MYSQL_ROOT_PASSWORD
           value: admin
         resources: {}

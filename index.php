@@ -3,9 +3,9 @@ error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
 $dbname = 'mysql';  // don't update this line 
-$dbuser = 'abdo';
-$dbpass = 'admin';
-$dbhost = 'mysql-db';
+$dbuser = getenv('DB_USER');
+$dbpass = getenv('DB_PASS');
+$dbhost = getenv('DB_HOST');
  
 $link = mysqli_connect($dbhost, $dbuser, $dbpass) or die("Unable to Connect to '$dbhost'");
 mysqli_select_db($link, $dbname) or die("Could not open the db '$dbname'");
