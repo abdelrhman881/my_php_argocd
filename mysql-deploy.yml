@@ -23,7 +23,7 @@ spec:
           valueFrom:
             secretKeyRef:
               name: app-conf
-              key: root
+              key: DB_USER
         - name: DB_PASS
           valueFrom:
             secretKeyRef:
